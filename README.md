@@ -18,11 +18,11 @@ go get loadstrike.com/sdk/go
 
 ## v0.2 Migration
 
-Go SDK v0.2.4 includes dependency security updates and requires Go 1.26.11 or later. The v0.2.2 release introduced separately launched NATS agents and remote multi-process Load Engine V2. Before running workloads:
+Go SDK v0.2.5 includes a WebSocket dependency security fix and requires Go 1.26.11 or later. Before running workloads, update your project.
 
 1. Install Go 1.26.11 or later.
-2. After v0.2.4 is published, run `go get loadstrike.com/sdk/go@v0.2.4`.
-3. Configure a valid runner key and run the workload; normal license validation remains required.
+2. After v0.2.5 is published, run `go get loadstrike.com/sdk/go@v0.2.5`.
+3. Configure a valid runner key and run the workload.
 
 The separate-agent and remote Load Engine V2 support described below requires Go SDK v0.2.2 or later and its matching signed runtime. The immutable published v0.2.1 runtime predates these changes; updating the public wrapper alone does not add them to that runtime. Existing release tags and runtime artifacts remain unchanged.
 

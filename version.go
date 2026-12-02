@@ -1,7 +1,7 @@
 package loadstrike
 
 const (
-	moduleVersion          = "v0.2.4"
+	moduleVersion          = "v0.2.5"
 	runtimeProtocolVersion = 2
 
 	runtimeCapabilityCallbackLogsV1                = "callback-logs-v1"

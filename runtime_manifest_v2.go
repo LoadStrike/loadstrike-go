@@ -584,7 +584,7 @@ func validateRuntimeManifestV2Claims(
 	}
 	if strings.HasPrefix(claims.RuntimeVersion, "v0.2.") {
 		requiredToolchain := runtimeManifestV02Toolchain
-		if claims.RuntimeVersion == "v0.2.4" {
+		if claims.RuntimeVersion == "v0.2.4" || claims.RuntimeVersion == "v0.2.5" {
 			requiredToolchain = "go1.26.11"
 		}
 		if claims.Toolchain != requiredToolchain {
